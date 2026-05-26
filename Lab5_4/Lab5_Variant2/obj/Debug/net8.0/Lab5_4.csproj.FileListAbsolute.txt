@@ -1,0 +1,15 @@
+C:\Users\danil\Desktop\Lab5_Variant2\Lab5_Variant2\bin\Debug\net8.0\Lab5_4.exe
+C:\Users\danil\Desktop\Lab5_Variant2\Lab5_Variant2\bin\Debug\net8.0\Lab5_4.deps.json
+C:\Users\danil\Desktop\Lab5_Variant2\Lab5_Variant2\bin\Debug\net8.0\Lab5_4.runtimeconfig.json
+C:\Users\danil\Desktop\Lab5_Variant2\Lab5_Variant2\bin\Debug\net8.0\Lab5_4.dll
+C:\Users\danil\Desktop\Lab5_Variant2\Lab5_Variant2\bin\Debug\net8.0\Lab5_4.pdb
+C:\Users\danil\Desktop\Lab5_Variant2\Lab5_Variant2\obj\Debug\net8.0\Lab5_4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Desktop\Lab5_Variant2\Lab5_Variant2\obj\Debug\net8.0\Lab5_4.AssemblyInfoInputs.cache
+C:\Users\danil\Desktop\Lab5_Variant2\Lab5_Variant2\obj\Debug\net8.0\Lab5_4.AssemblyInfo.cs
+C:\Users\danil\Desktop\Lab5_Variant2\Lab5_Variant2\obj\Debug\net8.0\Lab5_4.csproj.CoreCompileInputs.cache
+C:\Users\danil\Desktop\Lab5_Variant2\Lab5_Variant2\obj\Debug\net8.0\Lab5_4.sourcelink.json
+C:\Users\danil\Desktop\Lab5_Variant2\Lab5_Variant2\obj\Debug\net8.0\Lab5_4.dll
+C:\Users\danil\Desktop\Lab5_Variant2\Lab5_Variant2\obj\Debug\net8.0\refint\Lab5_4.dll
+C:\Users\danil\Desktop\Lab5_Variant2\Lab5_Variant2\obj\Debug\net8.0\Lab5_4.pdb
+C:\Users\danil\Desktop\Lab5_Variant2\Lab5_Variant2\obj\Debug\net8.0\Lab5_4.genruntimeconfig.cache
+C:\Users\danil\Desktop\Lab5_Variant2\Lab5_Variant2\obj\Debug\net8.0\ref\Lab5_4.dll
